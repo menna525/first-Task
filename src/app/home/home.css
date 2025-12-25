@@ -1,0 +1,59 @@
+/* مفيش reset عام هنا عشان Angular */
+:host {
+  display: block;
+}
+
+/* Section الرئيسية */
+.home {
+  min-height: 80vh;
+  background-color: #1abc9c;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* المحتوى */
+.home-content {
+  text-align: center;
+  color: #fff;
+}
+
+/* الصورة */
+.home-img {
+  width: 250px;
+  margin-bottom: 30px;
+}
+
+/* العنوان */
+.home-title {
+  font-size: 3rem;
+  font-weight: 800;
+  margin-bottom: 20px;
+}
+
+/* divider */
+.divider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.divider .line {
+  width: 80px;
+  height: 4px;
+  background-color: #fff;
+  border-radius: 2px;
+}
+
+.divider i {
+  font-size: 1.5rem;
+}
+
+/* النص */
+.home-text {
+  font-size: 1.1rem;
+  font-weight: 500;
+}

@@ -1,0 +1,43 @@
+.contact {
+  background-color: #ecf0f1;
+}
+
+.contact h2 {
+  color: #2c3e50;
+  letter-spacing: 2px;
+}
+
+.divider .line {
+  width: 80px;
+  height: 4px;
+  border-radius: 2px;
+}
+
+.divider i {
+  font-size: 1rem;
+  color: #2c3e50;
+}
+
+.form-control {
+  border-radius: 0.25rem;
+  padding: 1rem;
+  font-size: 1rem;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(26, 188, 156, 0.25);
+  border-color: #1abc9c;
+}
+
+.btn-primary {
+  background-color: #1abc9c;
+  border-color: #1abc9c;
+  padding: 0.75rem 2rem;
+  font-size: 1.1rem;
+  transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: #16a085;
+  border-color: #16a085;
+}

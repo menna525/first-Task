@@ -1,0 +1,43 @@
+<section class="Portfolio">
+  <h2 class="Portfolio-title">PORTFOLIO COMPONENT</h2>
+  <div class="divider">
+    <div class="line"></div>
+    <i class="fa-solid fa-star"></i>
+    <div class="line"></div>
+  </div>
+  <div class="gallery">
+    <div class="image-container">
+      <img src="/images/poert1.png" alt="Image 1" (click)="openLightbox('/images/poert1.png')" class="thumb">
+      <div class="overlay">
+        <i class="fa-solid fa-plus"></i>
+      </div>
+    </div>
+    <div class="image-container">
+      <img src="/images/port2.png" alt="Image 2" (click)="openLightbox('/images/port2.png')" class="thumb">
+      <div class="overlay">
+        <i class="fa-solid fa-plus"></i>
+      </div>
+    </div>
+    <div class="image-container">
+      <img src="/images/port3.png" alt="Image 3" (click)="openLightbox('/images/port3.png')" class="thumb">
+      <div class="overlay"><i class="fa-solid fa-plus"></i></div>
+    </div>
+    <div class="image-container">
+      <img src="/images/poert1.png" alt="Image 1" (click)="openLightbox('/images/poert1.png')" class="thumb">
+      <div class="overlay"><i class="fa-solid fa-plus"></i></div>
+    </div>
+    <div class="image-container">
+      <img src="/images/port2.png" alt="Image 2" (click)="openLightbox('/images/port2.png')" class="thumb">
+      <div class="overlay"><i class="fa-solid fa-plus"></i></div>
+    </div>
+    <div class="image-container">
+      <img src="/images/port3.png" alt="Image 3" (click)="openLightbox('/images/port3.png')" class="thumb">
+      <div class="overlay"><i class="fa-solid fa-plus"></i></div>
+    </div>
+  </div>
+
+  <!-- Lightbox -->
+  <div class="lightbox" [class.active]="isLightboxOpen" (click)="closeLightbox()">
+    <img [src]="selectedImg" class="lightbox-img">
+  </div>
+</section>
